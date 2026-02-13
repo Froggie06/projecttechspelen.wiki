@@ -3,7 +3,6 @@ regels voor coderen techspelen:
 JAVASCRIPT
 - namen en functies en variabelen: alles kleine letters
 - gebruik zoveel mogelijk arrow functies: =>
-- mocht je in de dev werken -> laat het weten in de groepsapp
 - geen ; op het eind!!!!!!!!
 - namen van variabelen en functies een logische naam geven
 - geen onduidelijke afkortingen gebruiken
@@ -21,4 +20,23 @@ CSS
 HTML
 - geef classes een logische naam
 - nest je code goed
+
+BRANCHES
+- werk zoveel mogelijk in je eigen branch
+- mocht je in de dev werken/iets toevoegen -> laat het weten in de groepsapp
+- als we pushen naar main -> alleen als we met zijn alle zijn
+- is er een code review nodig, laat het weten in de groepsapp, zodat iemand dit snel kan reviewen
+- niet tegelijkertijd iets in de dev pushen, wacht tot dat de andere klaar is
+- main branch alleen mergen/pushen als: iedereen akkoord is, de dev stabiel is en er geen open bugs zijn
+
+ALGEMENE REGELS:
+- niet alles op het laatste moment willen doen
+- laten weten als je niet aanwezig kan zijn
+- eigen deadline stellen in overleg (dit zorgt voor meer stuctuur en rust aan het einde)
+- als iets niet leuk/je krijgt iets niet optijd af, vraag optijd om hulp
+- taakverdeling in GitHub Issues
+- check aan het begin van de week wie wat doet, en aan het eind wat af is
+- test je eigen code altijd voordat je pusht
+- schrijf duidelijke commit messages (waarvoor dient de code en wat commit je precies)
+- belangrijke keuzes kort documenteren in de README (handig voor de docenten en ons cijfer ;))
 
