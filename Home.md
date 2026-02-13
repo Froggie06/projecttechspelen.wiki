@@ -30,6 +30,7 @@ BRANCHES
 - main branch alleen mergen/pushen als: iedereen akkoord is, de dev stabiel is en er geen open bugs zijn
 
 ALGEMENE REGELS:
+- maak zo veel mo\gelijk commits (1x in het half uur/uur)
 - niet alles op het laatste moment willen doen
 - laten weten als je niet aanwezig kan zijn
 - eigen deadline stellen in overleg (dit zorgt voor meer stuctuur en rust aan het einde)
