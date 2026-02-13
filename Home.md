@@ -33,7 +33,7 @@ ALGEMENE REGELS:
 - niet alles op het laatste moment willen doen
 - laten weten als je niet aanwezig kan zijn
 - eigen deadline stellen in overleg (dit zorgt voor meer stuctuur en rust aan het einde)
-- als iets niet leuk/je krijgt iets niet optijd af, vraag optijd om hulp
+- als iets niet lukt/je krijgt iets niet optijd af, vraag optijd om hulp
 - taakverdeling in GitHub Issues
 - check aan het begin van de week wie wat doet, en aan het eind wat af is
 - test je eigen code altijd voordat je pusht
