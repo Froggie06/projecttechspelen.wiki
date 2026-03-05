@@ -13,7 +13,7 @@ We hebben naar 3 ideeën gekeken:
 - Weergave van game-statistieken 
 - Werkt goed op mobiel
 
-### gebruikersmatching
+### Gebruikersmatching
 - Regio
 - Taal
 - Soort game -> speeltijd, skill/level
