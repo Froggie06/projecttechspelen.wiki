@@ -1,6 +1,6 @@
-regels voor coderen techspelen:
+# regels voor coderen techspelen:
 
-JAVASCRIPT
+## JAVASCRIPT
 - namen en functies en variabelen: alles kleine letters
 - gebruik zoveel mogelijk arrow functies: =>
 - geen ; op het eind!!!!!!!!
@@ -13,15 +13,15 @@ JAVASCRIPT
 - begin jouw stuk code met // + uitleg en als je code klaar is met // aangeven dat het einde is bereikt van die code
 - houd de opzet van functies constant bijvoorbeeld: addMonthToDate en addTimeToDate. Niet addMonthToDate en add_Time_To_Date
 
-CSS
+## CSS
 - houdt de opzet van CSS gelijk aan de opzet van HTML -> header styling bovenaan en footer styling onderaan
 - alles in em of rem, geen pixels -> anders in overleg
 
-HTML
+## HTML
 - geef classes een logische naam
 - nest je code goed
 
-BRANCHES
+## BRANCHES
 - werk zoveel mogelijk in je eigen branch
 - mocht je in de dev werken/iets toevoegen -> laat het weten in de groepsapp
 - als we pushen naar main -> alleen als we met zijn alle zijn
@@ -29,7 +29,7 @@ BRANCHES
 - niet tegelijkertijd iets in de dev pushen, wacht tot dat de andere klaar is
 - main branch alleen mergen/pushen als: iedereen akkoord is, de dev stabiel is en er geen open bugs zijn
 
-ALGEMENE REGELS:
+## ALGEMENE REGELS:
 - maak zo veel mo\gelijk commits (1x in het half uur/uur)
 - niet alles op het laatste moment willen doen
 - laten weten als je niet aanwezig kan zijn
