@@ -1,6 +1,6 @@
-# feedback sessie 1 codeer voorbeelden
+# Codevoorbeelden voor functies
 
-1. Leeftijds categorieën
+## Leeftijdscheck voorbeeldcode
 
 <!DOCTYPE html>
 <html>
