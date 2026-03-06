@@ -1,4 +1,4 @@
-# regels voor coderen techspelen:
+# Regels voor coderen techspelen:
 
 ## JAVASCRIPT
 - namen en functies en variabelen: alles kleine letters
