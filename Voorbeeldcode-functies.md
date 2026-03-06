@@ -2,13 +2,13 @@
 
 ## Leeftijdscheck voorbeeldcode
 
-<!DOCTYPE html>
-<html>
-<body>
-    <h3>Vul je geboortedatum in:</h3>
-    <input type="date" id="geboortedatum">
-    <button onclick="checkLeeftijd()">Verstuur</button>
-    <p id="resultaat"></p>
+<.!DOCTYPE html>
+<.html>
+<.body>
+    <.h3>Vul je geboortedatum in:</h3>
+    <.input type="date" id="geboortedatum">
+    <.button onclick="checkLeeftijd()">Verstuur</button>
+    <.p id="resultaat"></p>
 
     <script>
         function checkLeeftijd() {
@@ -35,5 +35,5 @@
             }
         }
     </script>
-</body>
-</html>
+<./body>
+<./html>
