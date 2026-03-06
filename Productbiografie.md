@@ -130,7 +130,7 @@ Jong volwassen gamers die opzoek zijn naar andere gamers om mobiele multiplayer 
 
 
 ## Stijlblad
-
+![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/GameLink.png)
 
 ## Wireframes
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/wireframes%20schetsen.jpg)
