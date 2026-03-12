@@ -132,8 +132,10 @@ Jong volwassen gamers die opzoek zijn naar andere gamers om mobiele multiplayer 
 ## Stijlblad
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/GameLink.png)
 Dit was ons originele stijlblad, hier kregen wij de feedback over dat dit te stereotyperend was. Daarom zijn wij verder gaan kijken naar een kleurenpalet die minder stereotyperend is, maar wel bij de doelgroep past.
+
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/GameLink%20stijlblad%202.png)
 Dit is onze uiteindelijke keuze geworden. Dit past nogsteeds bij de doelgroep, maar is niet neon. We zijn een beetje ingegaan op het vintage japan gamestijl.
+
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/GameLink%20stijlblad%203.png)
 We hadden deze ook gemaakt als stijlblad. Uiteindelijk hebben we deze niet gekozen. De kleuren waren we erg blij mee, alleen past het niet bij de doelgroep.
 
