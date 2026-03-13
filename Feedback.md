@@ -8,3 +8,5 @@
 ## Feedbacksessie 2 
 ### Hulpvragen
 - We hebben nu een werkende fetch van de API alleen dit wordt nu gepost op een mobile-games pagina (is ook zo gecodeerd) hoe kunnen we dit dan uiteindelijk te zien laten krijgen in 'add your games' zoekfunctie?
+
+er zou een keuze gemaakt moeten worden om het de doen vanuit de view of de server. alleen er is bij ons geen andere keuze om te maken dan het via de server te doen. Vanwege de de secret client id die in de .ENV staat, daarom hebben wij besloten om zo verder te gaan
