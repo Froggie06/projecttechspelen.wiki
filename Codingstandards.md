@@ -16,6 +16,7 @@
 ## CSS
 - houdt de opzet van CSS gelijk aan de opzet van HTML -> header styling bovenaan en footer styling onderaan
 - alles in em of rem, geen pixels -> anders in overleg
+- CSS bestanden op basis van componeten (voor elk component een css bestand)
 
 ## HTML
 - geef classes een logische naam
