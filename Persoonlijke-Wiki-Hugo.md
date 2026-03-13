@@ -28,4 +28,5 @@ nog niks goed en niks fout
 aan mijn code beginnen
 
 ### Hulpvragen
+Op het moment heb ik nog geen hulpvragen
 
