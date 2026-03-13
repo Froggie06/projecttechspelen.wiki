@@ -11,4 +11,4 @@
 
 er zou een keuze gemaakt moeten worden om het de doen vanuit de view of de server. alleen er is bij ons geen andere keuze om te maken dan het via de server te doen. Vanwege de de secret client id die in de .ENV staat, daarom hebben wij besloten om zo verder te gaan.
 
-## Feedbacksessie 2 
+## Feedbacksessie 3
