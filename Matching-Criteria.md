@@ -2,6 +2,5 @@
 
 ## Matching data
 - Games
-- Regio
-- Taal
+- Provincie
 - Competitief of Casual
