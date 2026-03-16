@@ -13,4 +13,6 @@ er zou een keuze gemaakt moeten worden om het de doen vanuit de view of de serve
 
 - Hij slaat de oude profielfoto's nog op in een mapje 'uploads' kunnen deze als ze zijn aangepast automatisch verwijderd worden?
 
+Inplaats van een POST een PATCH doen. Nu doet die iets opslaan wat er nog niet is, maar het is er al dus moet je het wijzigen -> daarom PATCH
+
 ## Feedbacksessie 3
