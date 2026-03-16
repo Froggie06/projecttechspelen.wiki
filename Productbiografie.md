@@ -43,6 +43,12 @@ We hebben naar 3 ideeën gekeken:
 - Front-end
 - Back-end
 
+### API
+- Via de view laden
+- Via de server
+
+- Wij hebben er voor gekozen om de API te fetchen via de server. Dit heeft er mee te maken dat er secret code nodig is voor deze API en deze te laten werken. Daardor hebben wij niet echt een andere keus dan dit in de server te doen. Anders staat onze client_ID online op GitHub en dat willen we voorkomen.
+
 ### Matching
 
 ### Profiel
