@@ -2,7 +2,7 @@
 
 ## Matching data
 - Games
-- Provincie
+- Provincie -> mensen kunnen zelf aangeven of ze deze willen invoeren of niet
 - Speelstijl (Competitief of Casual)
 
 ## Vormgeving matching
