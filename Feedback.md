@@ -16,3 +16,6 @@ er zou een keuze gemaakt moeten worden om het de doen vanuit de view of de serve
 Inplaats van een POST een PATCH doen. Nu doet die iets opslaan wat er nog niet is, maar het is er al dus moet je het wijzigen -> daarom PATCH
 
 ## Feedbacksessie 3
+
+### Hulpvragen
+defaultAvatar in static/images map. pakt m niet in EJS.
