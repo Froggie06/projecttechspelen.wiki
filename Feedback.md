@@ -19,3 +19,6 @@ Inplaats van een POST een PATCH doen. Nu doet die iets opslaan wat er nog niet i
 
 ### Hulpvragen
 defaultAvatar in static/images map. pakt m niet in EJS.
+
+### Feedback Berry
+Op het moment dat iemand de game toevoegd aan hun favorieten wordt deze éénmalig als ID opgeslagen in de games collection. Als een andere gebruiker dezelfde game wilt toevoegen moet deze NIET opnieuw in de games collection worden toegevoegd, maar moet dezelfde gameID in de arry komen van deze gebruiker.
