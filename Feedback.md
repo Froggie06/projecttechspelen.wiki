@@ -31,3 +31,5 @@ In de server.ejs en in de database stond de oude naam van de file.
 
 ### Hulpvragen
 - matched personen worden nu niet opgeslagen in een aparte collection, is dit nodig?
+
+Op het moment dat je met iemand samen een spel wilt spelen, moet dit worden opgeslagen in de database
