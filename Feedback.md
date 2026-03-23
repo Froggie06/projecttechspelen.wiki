@@ -26,3 +26,8 @@ In de server.ejs en in de database stond de oude naam van de file.
 - Op het moment dat iemand de game toevoegd aan hun favorieten wordt deze éénmalig als ID opgeslagen in de games collection. Als een andere gebruiker dezelfde game wilt toevoegen moet deze NIET opnieuw in de games collection worden toegevoegd, maar moet dezelfde gameID in de arry komen van deze gebruiker.
 
 - Na het vertellen van onze matching criteria vertelde Berry dat het belangrijk is om eerst op de games te matchen en dat zichtbaar te krijgen in een carousel/array. En dan gaan kijken of we kunnen matchen op de andere criteria
+
+## Feedbacksessie 4
+
+### Hulpvragen
+- matched personen worden nu niet opgeslagen in een aparte collection, is dit nodig?
