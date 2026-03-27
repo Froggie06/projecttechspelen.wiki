@@ -33,3 +33,18 @@ Als een stukje code niet gelijk lukt of ik begrijp het niet gelijk, dat ik even 
 
 ### Wat kan beter?
 
+## Feedbacksessie 4
+1. Hoe is mijn communicatie binnen het team?
+-
+2. Zijn er dingen die ik anders of beter zou kunnen doen in mijn rol?
+- 
+3. Helpt mijn werk bij het overzicht houden in het project?
+-
+4. Wat zou je mij aanraden om te blijven doen?
+- 
+
+### Wat gaat goed?
+
+### Wat kan beter?
+
+
