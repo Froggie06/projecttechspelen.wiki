@@ -62,7 +62,7 @@ We hebben naar 3 ideeën gekeken:
 - gebruikers moeten zich iedere keer als ze de website openen, inloggen. Dat heeft ermee te maken dat wij ze automatisch na een uur dat ze niet actief zijn op de website terug naar het log in scherm brengen, in verband met security.
 
 ## Doelgroep:
-Jong volwassen gamers die opzoek zijn naar andere gamers om mobiele multiplayer games mee te kunnen spelen. Ze willen nieuwe mensen ontmoeten met dezelfde interesse in games, samen gamen en teams vormen. Deze doelgroep hecht waarde aan sociale interactie, competitie en plezier. Ze gebruiken mobiele platforms om laagdrempelig contact te leggen met andere gamers om samen te gaan gamen.
+Onze doelgroep zijn gamers die opzoek zijn naar andere gamers om mobiele multiplayer games mee te kunnen spelen. Ze willen nieuwe mensen ontmoeten met dezelfde interesse in games, samen gamen en teams vormen. Deze doelgroep hecht waarde aan sociale interactie, competitie en plezier. Ze gebruiken mobiele platforms om laagdrempelig contact te leggen met andere gamers om samen te gaan gamen.
 
 ## Job stories
 1. Wanneer ik voor het eerst de website bezoek, wil ik snel een account kunnen aanmaken, zodat ik direct kan beginnen met het vinden van andere spelers.
