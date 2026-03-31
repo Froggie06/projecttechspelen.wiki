@@ -51,19 +51,21 @@ Onderbouwing:
 - Front-end
 - Back-end
 
-Onderbouwing:
+Onderbouwing: We doen het filteren en sorteren in de back-end, omdat de data uit een database wordt opgehaald. Door de functie direct bij de database uit te voeren, hoeven we alleen de relevante resultaten naar de view te sturen.
 
 ### API
 - Via de view laden
 - Via de server
 
-Onderbouwing: Wij hebben er voor gekozen om de API te fetchen via de server. Dit heeft er mee te maken dat er secret code nodig is voor deze API en deze te laten werken. Daardor hebben wij niet echt een andere keus dan dit in de server te doen. Anders staat onze client_ID online op GitHub en dat willen we voorkomen.
+Onderbouwing: Wij hebben er voor gekozen om de API te fetchen via de server. Dit heeft er mee te maken dat er secret code nodig is voor deze API om deze te laten werken. Daardoor hebben wij niet een keus dan dit in de server te doen. Anders staat onze client_ID online op GitHub en dat willen we voorkomen.
 
 ### Security
 - Loguit sessie
-- Hashen wachtwoord
 
-Onderbouwing: gebruikers moeten zich iedere keer als ze de website openen, inloggen. Dat heeft ermee te maken dat wij ze automatisch na een uur dat ze niet actief zijn op de website terug naar het log in scherm brengen, in verband met security.
+Onderbouwing: Gebruikers moeten zich iedere keer als ze de website openen, inloggen. Dat heeft ermee te maken dat wij ze automatisch na een uur dat ze niet actief zijn op de website terug naar het log in scherm brengen, in verband met security.
+
+### Matching
+- 
 
 ## Doelgroep:
 Onze doelgroep zijn gamers die opzoek zijn naar andere gamers om mobiele multiplayer games mee te kunnen spelen. Ze willen nieuwe mensen ontmoeten met dezelfde interesse in games, samen gamen en teams vormen. Deze doelgroep hecht waarde aan sociale interactie, competitie en plezier. Ze gebruiken mobiele platforms om laagdrempelig contact te leggen met andere gamers om samen te gaan gamen.
