@@ -33,3 +33,21 @@ In de server.ejs en in de database stond de oude naam van de file.
 - matched personen worden nu niet opgeslagen in een aparte collection, is dit nodig?
 
 Op het moment dat je met iemand samen een spel wilt spelen, moet dit worden opgeslagen in de database
+
+## Gebruikerstest
+### Stappen
+1. Account aanmaken
+2. Profiel bewerken
+3. Filter en sorteer en match
+4. Maak een connectie
+
+### Test resultaten (feedback)
+- Wachtwoord eisen eerder later zien (onder het invoer veld)
+- Wachtwoord weergave optie toevoegen in het veld
+- Iconen verrijken met tekst en een witte achtergrond voor extra leesbaarheid
+- Minder uitgebreide tekst op de matching pagina (verwarrend)
+- Bevestig wachtwoord veld
+
+Optionele toevoegingen
+- Filters automatisch ingevuld hebben aan de hand van jou ingestelde profiel voorkeuren
+
