@@ -137,7 +137,7 @@ Dit was ons originele stijlblad, hier kregen wij de feedback over dat dit te ste
 Dit is onze uiteindelijke keuze geworden. Dit past nogsteeds bij de doelgroep, maar is niet neon. We zijn een beetje ingegaan op het vintage japan gamestijl.
 
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/GameLink%20stijlblad%203.png)
-We hadden deze ook gemaakt als stijlblad. Uiteindelijk hebben we deze niet gekozen. De kleuren waren we erg blij mee, alleen past het niet bij de doelgroep.
+Dit is ons stijlblad voor de light-mode die we in de website hebben. Zo houden we meer rekening met toegankelijkheid.
 
 ## Wireframes
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/wireframes%20schetsen.jpg)
