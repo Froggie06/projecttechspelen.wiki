@@ -15,15 +15,12 @@ We hebben naar 3 ideeën gekeken:
 
 ### Gebruikersmatching
 - Regio
-- Taal
 - Soort game -> speeltijd, skill/level
 - Casual of competitive
-- Leeftijd
-- Activiteit (hoe actief iemand is)
 
 ### Privacy en veiligheid
 - Encrypted gegevens
-- Mogelijkheid om gegevens te kunnen verbergen
+- Mogelijkheid om regio niet mee te kunnen nemen in de matching
 - Rapporteren en blokkeren van andere gebruikers
 - Beveiligde login en data opslag
 
@@ -49,14 +46,9 @@ We hebben naar 3 ideeën gekeken:
 
 - Wij hebben er voor gekozen om de API te fetchen via de server. Dit heeft er mee te maken dat er secret code nodig is voor deze API en deze te laten werken. Daardor hebben wij niet echt een andere keus dan dit in de server te doen. Anders staat onze client_ID online op GitHub en dat willen we voorkomen.
 
-### Matching
-
-
 ### Profiel
 - Gebruikers zelf updaten levels
 - Gamecenter kunnen matchen
-
-### Opslaan van favoriete game
 
 ### Security
 - gebruikers moeten zich iedere keer als ze de website openen, inloggen. Dat heeft ermee te maken dat wij ze automatisch na een uur dat ze niet actief zijn op de website terug naar het log in scherm brengen, in verband met security.
@@ -71,24 +63,19 @@ Onze doelgroep zijn gamers die opzoek zijn naar andere gamers om mobiele multipl
 4. Wanneer ik de website gebruik, wil ik dat de interface goed werkt, zodat ik ook makkelijk mijn matches kan bekijken.
 5. Wanneer de API tijdelijk niet beschikbaar is, wil ik dat de website dit duidelijk aangeeft, zodat ik begrijp waarom bepaalde informatie ontbreekt.
 6. Wanneer ik mijn favoriete games heb ingevuld, wil ik spelers vinden die dezelfde games spelen, zodat we samen kunnen spelen.
-7. Wanneer ik op bepaalde tijden speel, wil ik gematcht worden met gamers die rond dezelfde tijd online zijn, zodat we makkelijker samen kunnen gamen.
-8. Wanneer ik voorkeuren instel voor taal, wil ik dat de matches hier rekening mee houden, zodat communicatie makkelijker is.
-9. Wanneer ik mijn account aanmaak, wil ik dat mijn persoonlijke gegevens veilig worden opgeslagen, zodat mijn privacy beschermd blijft.
-10. Wanneer ik mijn profiel instel, wil ik kunnen bepalen welke informatie zichtbaar is voor andere gebruikers, zodat ik controle heb over mijn privacy.
-11. Wanneer ik ongewenst gedrag ervaar van een andere gebruiker, wil ik die gebruiker kunnen blokkeren of rapporteren, zodat ik veilig gebruik kan maken van de website.
-12. Wanneer ik een gebruiker interessant vind, wil ik hun profiel kunnen bekijken, zodat ik meer informatie over hun favoriete games kan zien.
-13. Wanneer ik een match heb gevonden, wil ik een uitnodiging kunnen sturen om samen te kunnen gamen, zodat we direct kunnen beginnen met gamen.
-14. Wanneer ik nieuwe matches krijg, wil ik hiervan een melding ontvangen in de website, zodat ik zie wanneer ik een match heb.
-15. Wanneer ik al met iemand gematcht heb, wil ik een overzicht van mijn matches kunnen bekijken, zodat ik makkelijk terug kan vinden met wie ik kan gamen.
-16. Wanneer ik tijdelijk geen matches wil ontvangen, wil ik mijn profiel op pauze kunnen zetten, zodat andere gebruikers mij tijdelijk niet kunnen vinden.
-17. Wanneer ik mijn favoriete games toevoeg, wil ik suggesties krijgen van populaire games, zodat ik makkelijker mijn interesses kan invullen.
-18. Wanneer ik de website gebruik, wil ik dat pagina’s snel laden, zodat ik zonder vertraging door matches kan bladeren.
-19. Wanneer ik de website voor het eerst gebruik, wil ik een korte uitleg krijgen, zodat ik begrijp hoe ik matches kan vinden.
-20. Wanneer ik door profielen van andere spelers blader, wil ik duidelijk kunnen zien welke games we gemeen hebben, zodat ik snel kan beoordelen of we goed bij elkaar passen.
-21. Wanneer ik een fout maak bij het invullen van mijn gegevens, wil ik een duidelijke foutmelding krijgen, zodat ik weet wat ik moet aanpassen.
-22. Wanneer ik mijn favoriete games toevoeg, wil ik kunnen zoeken op naam van een game, zodat ik snel de juiste game kan vinden.
-23. Wanneer ik een account heb aangemaakt, wil ik eenvoudig kunnen inloggen en uitloggen, zodat ik mijn account veilig kan beheren.
-24. Wanneer ik de website langere tijd gebruik, wil ik dat mijn sessie veilig blijft maar automatisch uitlogt na een periode van inactiviteit, zodat mijn account beschermd blijft.
+7. Wanneer ik mijn account aanmaak, wil ik dat mijn persoonlijke gegevens veilig worden opgeslagen, zodat mijn privacy beschermd blijft.
+8. Wanneer ik mijn profiel instel, wil ik kunnen bepalen welke informatie zichtbaar is voor andere gebruikers, zodat ik controle heb over mijn privacy.
+9. Wanneer ik ongewenst gedrag ervaar van een andere gebruiker, wil ik die gebruiker kunnen blokkeren of rapporteren, zodat ik veilig gebruik kan maken van de website.
+10. Wanneer ik een gebruiker interessant vind, wil ik hun profiel kunnen bekijken, zodat ik meer informatie over hun favoriete games kan zien.
+11. Wanneer ik een match heb gevonden, wil ik een uitnodiging kunnen sturen om samen te kunnen gamen, zodat we direct kunnen beginnen met gamen.
+12. Wanneer ik nieuwe vriendverzoeken krijg, wil ik hiervan een melding ontvangen in de website, zodat ik zie wanneer ik een vriendverzoek heb.
+13. Wanneer ik al met iemand gematcht heb, wil ik een overzicht van mijn matches kunnen bekijken, zodat ik makkelijk terug kan vinden met wie ik kan gamen.
+14. Wanneer ik de website gebruik, wil ik dat pagina’s snel laden, zodat ik zonder vertraging door matches kan bladeren.
+15. Wanneer ik door profielen van andere spelers blader, wil ik duidelijk kunnen zien welke games we gemeen hebben, zodat ik snel kan beoordelen of we goed bij elkaar passen.
+16. Wanneer ik een fout maak bij het invullen van mijn gegevens, wil ik een duidelijke foutmelding krijgen, zodat ik weet wat ik moet aanpassen.
+17. Wanneer ik mijn favoriete games toevoeg, wil ik kunnen zoeken op naam van een game, zodat ik snel de juiste game kan vinden.
+18. Wanneer ik een account heb aangemaakt, wil ik eenvoudig kunnen inloggen en uitloggen, zodat ik mijn account veilig kan beheren.
+19. Wanneer ik de website langere tijd gebruik, wil ik dat mijn sessie veilig blijft maar automatisch uitlogt na een periode van inactiviteit, zodat mijn account beschermd blijft.
 
 ## Requirementlist 
 ### Accountbeheer
