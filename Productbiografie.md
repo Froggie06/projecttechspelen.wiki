@@ -4,8 +4,7 @@ We hebben naar 3 ideeën gekeken:
 - Find your dealer -> Ethisch niet helemaal oké
 - Mobile games matcher -> goede API beschikbaar en haalbaar
 
-
-- We hebben voor de mobile games matcher gekozen, omdat hier een goede API beschikbaar voor is en ons concept ook haalbaar is.
+Onderbouwing: We hebben voor de mobile games matcher gekozen, omdat hier een goede API beschikbaar voor is en ons concept ook haalbaar is.
 
 ## Gebruikersbelangen:
 ### Gebruiksgemak
@@ -16,13 +15,14 @@ We hebben naar 3 ideeën gekeken:
 - Weergave van game-statistieken 
 - Werkt goed op mobiel
 
+Onderbouwing: 
+
 ### Gebruikersmatching
 - Regio
 - Soort game
 - Casual of competitive
 
-
-- We matchen gebruikers op basis van regio, soort game en casual of competitieve qua speelstijl. Deze onderdelen zorgen ervoor dat spelers met vergelijkbare game interesses worden gematched. We hebben hiervoor gekozen, omdat ze de grootste impact hebben op de gebruikerservaring en tegelijkertijd haalbaar zijn binnen het project.
+Onderbouwing: We matchen gebruikers op basis van regio, soort game en casual of competitieve qua speelstijl. Deze onderdelen zorgen ervoor dat spelers met vergelijkbare game interesses worden gematched. We hebben hiervoor gekozen, omdat ze de grootste impact hebben op de gebruikerservaring en tegelijkertijd haalbaar zijn binnen het project.
 
 ### Privacy en veiligheid
 - Encrypted gegevens
@@ -30,11 +30,15 @@ We hebben naar 3 ideeën gekeken:
 - Rapporteren en blokkeren van andere gebruikers
 - Beveiligde login en data opslag
 
+Onderbouwing:
+
 ### Interactie
 - Discord kunnen koppelen, zodat gebruikers kunnen chatten met elkaar
 - Mogelijkheid voor een match
 - Uitnodingen sturen om met elkaar te kunnen spelen
 - Profielen bekijken van andere spelers
+
+Onderbouwing:
 
 ## Technische analyse:
 ### Login 
@@ -42,22 +46,25 @@ We hebben naar 3 ideeën gekeken:
 - Via gamecenter
 - Zelf een log in bouwen
 
+Onderbouwing:
+
 ### Filteren en sorteren
 - Front-end
 - Back-end
+
+Onderbouwing:
 
 ### API
 - Via de view laden
 - Via de server
 
-- Wij hebben er voor gekozen om de API te fetchen via de server. Dit heeft er mee te maken dat er secret code nodig is voor deze API en deze te laten werken. Daardor hebben wij niet echt een andere keus dan dit in de server te doen. Anders staat onze client_ID online op GitHub en dat willen we voorkomen.
-
-### Profiel
-- Gebruikers zelf updaten levels
-- Gamecenter kunnen matchen
+Onderbouwing: Wij hebben er voor gekozen om de API te fetchen via de server. Dit heeft er mee te maken dat er secret code nodig is voor deze API en deze te laten werken. Daardor hebben wij niet echt een andere keus dan dit in de server te doen. Anders staat onze client_ID online op GitHub en dat willen we voorkomen.
 
 ### Security
-- gebruikers moeten zich iedere keer als ze de website openen, inloggen. Dat heeft ermee te maken dat wij ze automatisch na een uur dat ze niet actief zijn op de website terug naar het log in scherm brengen, in verband met security.
+- Loguit sessie
+- Hashen wachtwoord
+
+Onderbouwing: gebruikers moeten zich iedere keer als ze de website openen, inloggen. Dat heeft ermee te maken dat wij ze automatisch na een uur dat ze niet actief zijn op de website terug naar het log in scherm brengen, in verband met security.
 
 ## Doelgroep:
 Onze doelgroep zijn gamers die opzoek zijn naar andere gamers om mobiele multiplayer games mee te kunnen spelen. Ze willen nieuwe mensen ontmoeten met dezelfde interesse in games, samen gamen en teams vormen. Deze doelgroep hecht waarde aan sociale interactie, competitie en plezier. Ze gebruiken mobiele platforms om laagdrempelig contact te leggen met andere gamers om samen te gaan gamen.
