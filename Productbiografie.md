@@ -4,6 +4,7 @@ We hebben naar 3 ideeën gekeken:
 - Find your dealer -> Ethisch niet helemaal oké
 - Mobile games matcher -> goede API beschikbaar en haalbaar
 
+
 - We hebben voor de mobile games matcher gekozen, omdat hier een goede API beschikbaar voor is en ons concept ook haalbaar is.
 
 ## Gebruikersbelangen:
@@ -19,6 +20,7 @@ We hebben naar 3 ideeën gekeken:
 - Regio
 - Soort game
 - Casual of competitive
+
 
 - We matchen gebruikers op basis van regio, soort game en casual of competitieve qua speelstijl. Deze onderdelen zorgen ervoor dat spelers met vergelijkbare game interesses worden gematched. We hebben hiervoor gekozen, omdat ze de grootste impact hebben op de gebruikerservaring en tegelijkertijd haalbaar zijn binnen het project.
 
