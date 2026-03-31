@@ -85,18 +85,13 @@ Onze doelgroep zijn gamers die opzoek zijn naar andere gamers om mobiele multipl
 
 ### Profielbeheer
 - Gebruikers moeten hun profielgegevens kunnen bekijken en aanpassen via een profielpagina.
-- Gebruikers moeten kunnen instellen welke profielinformatie zichtbaar is voor andere gebruikers.
-- Gebruikers moeten hun profiel tijdelijk kunnen pauzeren/op inactief kunnen zetten zodat zij niet zichtbaar zijn voor nieuwe matches.
 
 ### Gamevoorkeuren
 - Gebruikers moeten hun favoriete games kunnen toevoegen aan hun profiel.
 - Gebruikers moeten kunnen zoeken naar games op basis van de naam van een game.
-- De website moet suggesties geven van populaire games wanneer gebruikers hun favoriete games toevoegen.
 
 ### Matchmaking
 - De website moet spelers matchen op basis van gedeelde favoriete games.
-- De website moet spelers kunnen matchen op basis van vergelijkbare tijdzones.
-- De website moet spelers matchen op basis van dezelfde taalvoorkeur.
 - Gebruikers moeten een overzicht kunnen bekijken van alle bestaande matches.
 - Gebruikers moeten profielen van andere spelers kunnen bekijken om meer informatie over hun favoriete games te zien.
 - Bij het bekijken van een profiel moet duidelijk worden weergegeven welke games beide spelers gemeen hebben.
@@ -106,13 +101,10 @@ Onze doelgroep zijn gamers die opzoek zijn naar andere gamers om mobiele multipl
 - De website moet gebruikers informeren wanneer zij een nieuwe match hebben ontvangen.
 
 ### Veiligheid en moderatie
-- Gebruikers moeten andere gebruikers kunnen blokkeren.
-- Gebruikers moeten ongewenst gedrag van andere gebruikers kunnen rapporteren.
 - De website moet persoonlijke gegevens van gebruikers veilig opslaan.
 
 ### Gebruiksvriendelijkheid
 - De website moet een interface hebben die goed werkt op mobiele apparaten.
-- Nieuwe gebruikers moeten een korte uitleg krijgen over hoe het matchmaking systeem werkt.
 - Gebruikers moeten eenvoudig door verschillende matches kunnen navigeren.
 
 ### Performance
