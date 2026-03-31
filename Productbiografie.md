@@ -15,7 +15,7 @@ Onderbouwing: We hebben voor de mobile games matcher gekozen, omdat hier een goe
 - Weergave van game-statistieken 
 - Werkt goed op mobiel
 
-Onderbouwing: 
+Onderbouwing: Deze functies zorgen ervoor dat de website gemakkelijk te gebruiken is voor alle gebruikers. Door de focus te leggen op eenvoudig gebruik en snelheid kunnen gebruikers zonder moeite matches vinden. We kiezen express voor een mobiele vormgeving, omdat onze match website gaat over matches vinden met mobiele games. Zo kunnen onze gebruikers makkelijk tussen hun apps switchen, tussen hun games kijken en mensen vinden om mee te gamen.
 
 ### Gebruikersmatching
 - Regio
@@ -30,15 +30,14 @@ Onderbouwing: We matchen gebruikers op basis van regio, soort game en casual of 
 - Rapporteren en blokkeren van andere gebruikers
 - Beveiligde login en data opslag
 
-Onderbouwing:
+Onderbouwing: Met deze functies zorgen we ervoor dat onze gebruikers met vertrouwen onze website kunnen gebruiken. Door de security die de website hanteert beschermen wij de gegevens van de gebruikers en hebben zij zelf ook controle over hun informatie.
 
 ### Interactie
-- Discord kunnen koppelen, zodat gebruikers kunnen chatten met elkaar
 - Mogelijkheid voor een match
 - Uitnodingen sturen om met elkaar te kunnen spelen
 - Profielen bekijken van andere spelers
 
-Onderbouwing:
+Onderbouwing: Deze functies zorgen ervoor dat de gebruikers interactief met elkaar in contact kunnen komen. Ze hebben zelf de keuze met wie ze willen spelen.
 
 ## Technische analyse:
 ### Login 
