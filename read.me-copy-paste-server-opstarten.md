@@ -3,7 +3,7 @@
 Plaats de .env in de root van de website
 
 ## Stap 2
-Open de terminal en doe 'npm i'/'npm install'
+Open de terminal en doe 'npm i' of 'npm install'
 
 ## Stap 3
 Voer in de terminal 'npm run dev'
