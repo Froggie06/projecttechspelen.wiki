@@ -143,3 +143,5 @@ We hadden deze ook gemaakt als stijlblad. Uiteindelijk hebben we deze niet gekoz
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/wireframes%20schetsen.jpg)
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/wireframes1.jpg)
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/wireframes2.jpg)
+
+[Figma Document wireframes](https://www.figma.com/design/jEOLjrYewosLqvYo2t4AjM/MI-FI-Tech?node-id=0-1&t=biZM6GOycOE7wmu2-1)
