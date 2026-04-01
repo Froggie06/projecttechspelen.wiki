@@ -142,6 +142,9 @@ Onze doelgroep zijn gamers die opzoek zijn naar andere gamers om mobiele multipl
 
 ## Styling
 
+### Schermformaat
+- We hebben gekozen om de website te maken op mobiel. Dit heeft natuurlijk te maken dat onze gebruikers ook alleen maar gematched worden op mobiele games, daarom is het logisch dat we de website ook voor mobiel maken.
+
 ### Fonts
 - We hebben tussen meerdere fonts gekeken zoals: Quantico, Monda, Blinker, Cascadia Mono en Noto Sans. We hebben voor de laatste 2 gekozen. Dit om het leesbaar te houden maar toch dat randje van het gamen er in te laten. De Cascadia Mono heeft op een hele subtiele manier toch best dat technische/game achtige look. Daarom vonden wij dit een goede keus voor de headings en de Noto Sans paste hier erg mooi bij als leesbare rustige body tekst.
 
