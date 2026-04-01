@@ -61,8 +61,9 @@ Onderbouwing: Wij hebben er voor gekozen om de API te fetchen via de server. Dit
 
 ### Security
 - Loguit sessie
+- Salt op 10
 
-Onderbouwing: Gebruikers moeten zich iedere keer als ze de website openen, inloggen. Dat heeft ermee te maken dat wij ze automatisch na een uur dat ze niet actief zijn op de website terug naar het log in scherm brengen, in verband met security.
+Onderbouwing: Gebruikers moeten zich iedere keer als ze de website openen, inloggen. Dat heeft ermee te maken dat wij ze automatisch na een uur dat ze niet actief zijn op de website terug naar het log in scherm brengen, in verband met security. We hebben ervoor gekozen om de standaard salt te laten op 10, dit omdat 1 van onze vereisten is dat de website snel werkt en met een hogere salt wordt deze trager bij het maken/aanpassen van het wachtwoord.
 
 ### Matching
 - 
