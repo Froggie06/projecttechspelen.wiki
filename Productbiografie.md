@@ -66,7 +66,10 @@ Onderbouwing: Wij hebben er voor gekozen om de API te fetchen via de server. Dit
 Onderbouwing: Gebruikers moeten zich iedere keer als ze de website openen, inloggen. Dat heeft ermee te maken dat wij ze automatisch na een uur dat ze niet actief zijn op de website terug naar het log in scherm brengen, in verband met security. We hebben ervoor gekozen om de standaard salt te laten op 10, dit omdat 1 van onze vereisten is dat de website snel werkt en met een hogere salt wordt deze trager bij het maken/aanpassen van het wachtwoord.
 
 ### Matching
-- 
+- Op basis van percentage
+- Op basis van swipen
+
+Onderbouwing: Wij hebben er voor gekozen om de matching te laten basesren op percentage. Het swipen vonden wij te veel op tinder lijken en we willen dat de gebruikers met iedereen kunnen matchen en ze ook opnieuw tegen kunnen komen. Daarom doen we het op basis van percentage, zodat het hoogste percentage bovenaan komt te staan.
 
 ## Doelgroep:
 Onze doelgroep zijn gamers die opzoek zijn naar andere gamers om mobiele multiplayer games mee te kunnen spelen. Ze willen nieuwe mensen ontmoeten met dezelfde interesse in games, samen gamen en teams vormen. Deze doelgroep hecht waarde aan sociale interactie, competitie en plezier. Ze gebruiken mobiele platforms om laagdrempelig contact te leggen met andere gamers om samen te gaan gamen.
