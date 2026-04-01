@@ -31,22 +31,26 @@ Als een stukje code niet gelijk lukt of ik begrijp het niet gelijk, dat ik even 
 - Het tempo met het maken van de code volhouden.
 
 ### Wat gaat goed?
+Ik communiceer duidelijk met het team en zorg voor overzicht door taken en voortgang goed bij te houden. Daarnaast werk ik in een goed tempo en neem ik initiatief binnen het project.
 
 ### Wat kan beter?
+Ik kan nog werken aan meer rust bewaren tijdens het werken. Door minder te stressen en af en toe afstand te nemen, kan ik beter blijven werken.
 
 ## Feedbacksessie 4
 ### Vragen feedbacksessie 4:
 1. Hoe is mijn communicatie binnen het team?
--
+- Mijn communicatie is direct. Ik geef op tijd aan waar ik mee bezig ben en waar ik tegenaan loop.
 2. Zijn er dingen die ik anders of beter zou kunnen doen in mijn rol?
-- 
+- Ik kan nog iets meer hulp vragen over bij mijn werk, zodat ik zeker weet dat ik op de goede weg zit en ik dat ik optijd ondersteuning krijg.
 3. Helpt mijn werk bij het overzicht houden in het project?
--
+- Ja, doordat ik mijn taken goed bijhoud en duidelijk communiceer, blijft het voor het team overzichtelijk.
 4. Wat zou je mij aanraden om te blijven doen?
-- 
+- Als ik ergens vastloop, even afstand nemen van het probleem en er opnieuw naar kijken op een ander moment.
 
 ### Wat gaat goed?
+Ik werk zelfstandig en pak mijn taken snel op en zorg dat dit op tijd af is. Daarnaast denk ik mee met het team en blijf ik suggesties geven.
 
 ### Wat kan beter?
+Ik kan nog iets sneller om hulp vragen wanneer ik ergens langer op vastloop, zodat ik geen tijd verlies.
 
 
