@@ -1,9 +1,9 @@
 # Renske
 
-## Feedbacksessie 2
+## Feedbacksessie 1
 
 ### Feedback rol in het team
-### Vragen feedbacksessie 2:
+### Vragen feedbacksessie 1:
 1. Hoe is mijn communicatie binnen het team?
 - Perfect, als ik iets begrijp help ik mijn teamgenoten ook om het te begrijpen.
 2. Zijn er dingen die ik anders of beter zou kunnen doen in mijn rol?
@@ -19,8 +19,8 @@ Neem goed initiatief en neem mijn team mee in het begrijpen van wat er moet gebe
 ### Wat kan beter?
 Als een stukje code niet gelijk lukt of ik begrijp het niet gelijk, dat ik even de rust moet vinden en het moet loslaten en er later verder naar te kijken.
 
-## Feedbacksessie 3
-### Vragen feedbacksessie 3:
+## Feedbacksessie 2
+### Vragen feedbacksessie 2:
 1. Hoe is mijn communicatie binnen het team?
 - Communicatie is goed, erg duidelijk naar de rest van het team als er iets aan de hand is.
 2. Zijn er dingen die ik anders of beter zou kunnen doen in mijn rol?
@@ -36,8 +36,8 @@ Ik communiceer duidelijk met het team en zorg voor overzicht door taken en voort
 ### Wat kan beter?
 Ik kan nog werken aan meer rust bewaren tijdens het werken. Door minder te stressen en af en toe afstand te nemen, kan ik beter blijven werken.
 
-## Feedbacksessie 4
-### Vragen feedbacksessie 4:
+## Feedbacksessie 3
+### Vragen feedbacksessie 3:
 1. Hoe is mijn communicatie binnen het team?
 - Mijn communicatie is direct. Ik geef op tijd aan waar ik mee bezig ben en waar ik tegenaan loop.
 2. Zijn er dingen die ik anders of beter zou kunnen doen in mijn rol?
