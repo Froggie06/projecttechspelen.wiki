@@ -2,11 +2,9 @@
 
 ## JAVASCRIPT
 - namen en functies en variabelen: alles kleine letters
-- gebruik zoveel mogelijk arrow functies: =>
 - geen ; op het eind!!!!!!!!
 - namen van variabelen en functies een logische naam geven
 - geen onduidelijke afkortingen gebruiken
-- een functie mag maar 1 ding doen, anders nieuwe functie aanmaken
 - functies doen welke naam ze krijgen bijvoorbeeld: function addMonthToDate {}
 - dubbele code weghalen in overleg, zodat er geen onduidelijkheid onststaat
 - doe met // aangeven waar jouw stuk code voor dient, zodat het duidelijk is voor iedereen
