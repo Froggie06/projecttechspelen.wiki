@@ -45,7 +45,7 @@ Onderbouwing: Deze functies zorgen ervoor dat de gebruikers interactief met elka
 - Via gamecenter
 - Zelf een log in bouwen
 
-Onderbouwing:
+Onderbouwing: We hebben er voor gekozen om zelf een login functie te bouwen. Dit heeft met name te maken met het feit dat gamecenter het door privacy-wetgeving simpelweg niet toe laat om daarmee in te kunnen loggen en met Discord is het te veel in te weinig tijd om dit volledig en goed te kunnen aanpakken.
 
 ### Filteren en sorteren
 - Front-end
