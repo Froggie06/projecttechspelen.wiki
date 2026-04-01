@@ -22,13 +22,13 @@ Als een stukje code niet gelijk lukt of ik begrijp het niet gelijk, dat ik even 
 ## Feedbacksessie 3
 ### Vragen feedbacksessie 3:
 1. Hoe is mijn communicatie binnen het team?
--
+- Communicatie is goed, erg duidelijk naar de rest van het team als er iets aan de hand is.
 2. Zijn er dingen die ik anders of beter zou kunnen doen in mijn rol?
-- 
+- Probeer iets meer rust te vinden in het werk wat gedaan moet worden en niet te veel te stressen.
 3. Helpt mijn werk bij het overzicht houden in het project?
--
+- Ja, zeker. Duidelijk in de communicatie en altijd een fijn lijstje in de groepsapp.
 4. Wat zou je mij aanraden om te blijven doen?
-- 
+- Het tempo met het maken van de code volhouden.
 
 ### Wat gaat goed?
 
