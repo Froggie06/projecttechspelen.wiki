@@ -146,3 +146,9 @@ Dit is ons stijlblad voor de light-mode die we in de website hebben. Zo houden w
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/wireframes2.jpg)
 
 [Figma Document wireframes](https://www.figma.com/design/jEOLjrYewosLqvYo2t4AjM/MI-FI-Tech?node-id=0-1&t=biZM6GOycOE7wmu2-1)
+
+## Styling
+
+### Fonts
+
+### Kleuren
