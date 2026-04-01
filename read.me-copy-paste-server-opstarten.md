@@ -11,3 +11,6 @@ Voer in de terminal 'npm run dev'
 ## Stap 4
 Ga naar de browser en voer in 'http://localhost:3000/'
 
+## Stap 5
+Ga in inspecteren en zet de grootte op 390 x 844 voor het goede schermformaat. 
+
