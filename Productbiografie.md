@@ -129,17 +129,6 @@ Onze doelgroep zijn gamers die opzoek zijn naar andere gamers om mobiele multipl
 - De website moet duidelijke foutmeldingen tonen wanneer gebruikers onjuiste gegevens invoeren.
 - De website moet duidelijk laten zien wanneer een pagina niet beschikbaar is.
 
-
-## Stijlblad
-![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/GameLink.png)
-Dit was ons originele stijlblad, hier kregen wij de feedback over dat dit te stereotyperend was. Daarom zijn wij verder gaan kijken naar een kleurenpalet die minder stereotyperend is, maar wel bij de doelgroep past.
-
-![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/GameLink%20stijlblad%202.png)
-Dit is onze uiteindelijke keuze geworden. Dit past nogsteeds bij de doelgroep, maar is niet neon. We zijn een beetje ingegaan op het vintage japan gamestijl.
-
-![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/GameLink%20stijlblad%203.png)
-Dit is ons stijlblad voor de light-mode die we in de website hebben. Zo houden we meer rekening met toegankelijkheid.
-
 ## Wireframes
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/wireframes%20schetsen.jpg)
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/wireframes1.jpg)
@@ -150,5 +139,14 @@ Dit is ons stijlblad voor de light-mode die we in de website hebben. Zo houden w
 ## Styling
 
 ### Fonts
+- We hebben tussen meerdere fonts gekeken zoals: Quantico, Monda, Blinker, Cascadia Mono en Noto Sans. We hebben voor de laatste 2 gekozen. Dit om het leesbaar te houden maar toch dat randje van het gamen er in te laten. De Cascadia Mono heeft op een hele subtiele manier toch best dat technische/game achtige look. Daarom vonden wij dit een goede keus voor de headings en de Noto Sans paste hier erg mooi bij als leesbare rustige body tekst.
 
-### Kleuren
+### Stijlblad
+![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/GameLink.png)
+- Dit was ons originele stijlblad, hier kregen wij de feedback over dat dit te stereotyperend was. Daarom zijn wij verder gaan kijken naar een kleurenpalet die minder stereotyperend is, maar wel bij de doelgroep past.
+
+![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/GameLink%20stijlblad%202.png)
+- Dit is onze uiteindelijke keuze geworden. Dit past nogsteeds bij de doelgroep, maar is niet neon. We zijn een beetje ingegaan op het vintage japan gamestijl.
+
+![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/GameLink%20stijlblad%203.png)
+- Dit is ons stijlblad voor de light-mode die we in de website hebben. Zo houden we meer rekening met toegankelijkheid.
