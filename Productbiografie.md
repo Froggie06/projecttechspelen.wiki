@@ -157,3 +157,7 @@ Onze doelgroep zijn gamers die opzoek zijn naar andere gamers om mobiele multipl
 
 ![alt](https://github.com/Froggie06/projecttechspelen/blob/standaardproject/WikiAfbeeldingen/GameLink%20stijlblad%203.png)
 - Dit is ons stijlblad voor de light-mode die we in de website hebben. Zo houden we meer rekening met toegankelijkheid.
+
+## Moeilijkheden
+### Minify JS en CSS (Renske)
+- Ik heb geprobeerd de output te minifyen, dit is gelukt. Alleen onze styling word op verschillende manier overschreden, dus de minify zorgt ervoor dat de styling niet meer klopt. Daarom heb ik er voor gekozen om het te laten zoals het nu is.
