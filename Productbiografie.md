@@ -161,6 +161,7 @@ Onze doelgroep zijn gamers die opzoek zijn naar andere gamers om mobiele multipl
 ## Moeilijkheden
 ### Minify JS en CSS (Renske)
 - Ik heb geprobeerd de output te minifyen, dit is gelukt. Alleen onze styling word op verschillende manier overschreden, dus de minify zorgt ervoor dat de styling niet meer klopt. Daarom heb ik er voor gekozen om het te laten zoals het nu is.
+- het online zetten van de website op render lukt niet, dit heeft te maken met een Go mod die geinstaleerd moet worden, maar dat lukt niet
 
 ## Wat zouden wij nog willen toevoegen als we meer tijd hadden
 - Minify werkend krijgen en de styling volledig hierop werken
